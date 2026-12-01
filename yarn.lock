@@ -553,9 +553,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mswjs/interceptors@npm:^0.45.11":
-  version: 0.45.12
-  resolution: "@mswjs/interceptors@npm:0.45.12"
+"@mswjs/interceptors@npm:^0.45.14":
+  version: 0.45.14
+  resolution: "@mswjs/interceptors@npm:0.45.14"
   dependencies:
     "@open-draft/until": "npm:^3.0.1"
     "@types/debug": "npm:^4.1.13"
@@ -563,7 +563,7 @@ __metadata:
     is-node-process: "npm:^1.2.0"
     outvariant: "npm:^1.4.3"
     rettime: "npm:^0.11.12"
-  checksum: 10c0/ef0835ff687b69184333d81fb7d207c91d0540e8f417b63d2eeb994e30d97f193f81148faf06ab99efe7e449c976468d91525dc03c56ddf1e7edfe0a2def6f12
+  checksum: 10c0/c01eb5271e706e2a7d3562869a647a79642726f94be74e0121d9f7b4feacdf24e0c4dc4a54dd49d37bbed8ec25bc7e9eac6b4dfb60fb8e6c121321c4fd1ff5ac
   languageName: node
   linkType: hard
 
@@ -609,7 +609,7 @@ __metadata:
     jose: "npm:^6.2.18"
     knip: "npm:^6.47.0"
     lint-staged: "npm:^17.6.2"
-    nock: "npm:15.0.6"
+    nock: "npm:15.0.7"
     openid-client: "npm:^6.9.1"
     oxfmt: "npm:^0.79.0"
     oxlint: "npm:^1.94.0"
@@ -3220,12 +3220,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nock@npm:15.0.6":
-  version: 15.0.6
-  resolution: "nock@npm:15.0.6"
+"nock@npm:15.0.7":
+  version: 15.0.7
+  resolution: "nock@npm:15.0.7"
   dependencies:
-    "@mswjs/interceptors": "npm:^0.45.11"
-  checksum: 10c0/1fb6c86836baae41f154ce98e71325b18be680aba6828c94de1e807e403fdd0a7a4e97ccaf5d80561604559ce2f9a59b4ec8859004a04698b43a28f06172de91
+    "@mswjs/interceptors": "npm:^0.45.14"
+  checksum: 10c0/39baa28ca2514d4849108a929b9dbc7c6e5ebb41f600460d1447acbe49cddd45ec66b2ca51c198d7e3a2efbf1e8c2167f33b0d745638a12b92c9d1fb95f95b0d
   languageName: node
   linkType: hard
 
