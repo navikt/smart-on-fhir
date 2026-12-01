@@ -65,7 +65,7 @@
         "@navikt/tsm-oxfmt": "^0.0.11",
         "@navikt/tsm-oxlint": "^0.0.7",
         "@types/node": "26.6.6",
-        "@vitest/coverage-v8": "5.1.1",
+        "@vitest/coverage-v8": "5.1.2",
         "husky": "^9.1.7",
         "knip": "^6.47.0",
         "lint-staged": "^17.6.2",
@@ -81,7 +81,7 @@
         "vitepress": "^1.6.4",
         "vitepress-plugin-npm-commands": "^0.10.0",
         "vitepress-plugin-tabs": "^0.9.1",
-        "vitest": "^5.1.1",
+        "vitest": "^5.1.2",
         "vue": "^3.5.46",
         "zod": "^4.6.7"
     },
